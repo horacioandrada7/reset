@@ -19,7 +19,7 @@ Si Horacio pregunta "¿qué me falta?", "¿qué tengo pendiente?" o algo parecid
 - Sin testimonios, reseñas, cifras ni "Más elegido" inventados.
 - No nombrar a la Lic. Rosanna Acosta ni decir "avalado por una psicóloga".
 - La Lic. Silvia Agüero (con diéresis, nunca "Dra.") aparece solo cuando ella lo apruebe.
-- No usar "Menos scroll. Más vida." en piezas nuevas: el slogan está en revisión hasta el 20/12/2026.
+- Slogan: **"Bajá un cambio."** (elegido el 12/12/2026). Nunca usar "Menos scroll. Más vida.".
 - No mostrar como disponibles: Agenda 2027, 7 días interactivo, Life Planner, Organizador.
 - Nada de James Clear ni "Hábitos Atómicos".
 

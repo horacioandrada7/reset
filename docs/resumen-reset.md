@@ -26,7 +26,7 @@ Resumen armado el 12 de diciembre de 2026 con la hoja de ruta del proyecto RESET
 - Colores: olivo **#65745B**, salvia **#DCE2D2**, crema **#F3EFE5**, gris **#343B32** y blanco **#FFFEFA**.
 - Tipografías: **DM Serif Display** (títulos) e **Inter** (texto). En algunos PDFs los títulos salieron en Lora porque DM Serif no estaba disponible.
 - Estilo: minimalista, calmo, con mucho aire.
-- **Slogan: en revisión.** "Menos scroll. Más vida." se va a reemplazar (una app uruguaya, Rupta, usa casi lo mismo). **No usarlo en piezas o páginas nuevas** y reemplazarlo en la web cuando se elija el nuevo (fecha límite: domingo 20/12/2026). Opciones en estudio: "Reiniciá lo que importa.", "Volvé a disfrutar lo simple.", "Pausá. Respirá. Volvé a empezar." y "Herramientas simples para sentirte mejor.". Ninguna está aprobada todavía.
+- **Slogan (elegido por Horacio el 12/12/2026): "Bajá un cambio."** Reemplaza a "Menos scroll. Más vida." (no usar más: una app uruguaya, Rupta, usa casi lo mismo). En la web está arriba de todo en el inicio y en el pie de página; en la guía de 7 días ya se cambió en la última página.
 
 ## 4. Personaje: Horacio 3D
 - Personaje oficial, estilo **"Minimal Toy"**: figura 3D tipo juguete coleccionable de vinilo, materiales mate, cabeza grande y cuerpo compacto.
@@ -44,6 +44,7 @@ Resumen armado el 12 de diciembre de 2026 con la hoja de ruta del proyecto RESET
 | **Guía RESET 14 días** (PDF, continuación de la de 7) | **25.000 Gs** | Por WhatsApp (0992 775 154) | En venta |
 | **"Cuando la cabeza no para"** (PDF de rumiación: 5 ejercicios cortos, 12 páginas A5, versión color para el celular y versión para imprimir) | **Gratis** | **Comentar PAUSA** en Instagram, o descarga anónima en la web | Aprobado. **PDF subido a la web** el 12/12 (guias.html, versión celular y para imprimir). Falta el post PAUSA en Instagram |
 | **RESET Mandalas** (30 mandalas para imprimir y colorear, 3 niveles: simples, intermedias y detalladas; una frase por mandala; 33 páginas A4; versión color y versión para imprimir) | **Gratis** | Descarga anónima en la web (sin palabra clave en Instagram por ahora) | Hecho por Horacio el 12/12. **Subido a la web** el 12/12 (guias.html#mandalas y tarjeta en el inicio). Uso personal y familiar, no se permite venderlo |
+| **Mi 2027** (vision board con plan: palabra del año, tablero de 6 áreas, collage, fotos, cerrar 2026, 3 metas con freno, plan B y hábito chiquito (método WOOP), palabras para recortar; 11 páginas A4; versión color y para imprimir) | **Gratis** | Descarga anónima en la web | Hecho por Horacio. **Subido a la web** el 12/12 (guias.html#mi-2027 y tarjeta en el inicio). Cierra invitando a RESET Hábitos 2027 |
 | **RESET Hábitos 2027** (planilla anual en Google Sheets, pensada para el celular: hábitos, ánimo y tiempo de pantalla, rachas y estadísticas) | **35.000 Gs hasta el 31/1/2027**, después **40.000 Gs**. Las mejoras de 2027 les llegan gratis a quienes ya compraron | Lista de espera: **comentar o escribir HÁBITOS** (wa.me/595992775154?text=HÁBITOS). Después del pago se entrega por WhatsApp un link para hacer la copia + una guía en PDF | **Lanzamiento alrededor del 28/12/2026** |
 | **RESET Nutrición: "Qué cocino esta semana"** (con la Lic. Silvia Agüero, nutricionista): menú semanal + lista de compras, con un quiz gratis de 5 preguntas | **Precio sin definir** (en estudio: 35.000 a 45.000 Gs; versión premium con consulta: 120.000 a 150.000 Gs) | Quiz gratis en la web; el resultado se puede recibir por WhatsApp con la palabra **MENÚ**. Compra con link de pago o por WhatsApp con "NUTRICIÓN" | **Lanzamiento previsto alrededor del 30/12/2026, sujeto a que Silvia confirme y entregue el contenido**; si no llega, sale en enero |
 | **Agenda RESET 2027** | Tenía 30.000 Gs a confirmar | — | **Se dejó para después.** Se retoma como Agenda 2028 (lanzamiento en noviembre de 2027). **No mostrarla como disponible** |
@@ -60,6 +61,8 @@ Resumen armado el 12 de diciembre de 2026 con la hoja de ruta del proyecto RESET
 - **10/12:** se eligió el dominio **resetparaguay.com** (todavía no está comprado ni conectado).
 - **10/12:** se definió RESET Hábitos (anual, 35.000 Gs de lanzamiento, mejoras gratis) y la lista de espera HÁBITOS.
 - **10/12:** se decidió reemplazar el slogan "Menos scroll. Más vida.".
+- **12/12:** slogan nuevo: **"Bajá un cambio."**
+- **12/12:** se suben a la web la guía de 7 días (descarga directa, además de Instagram) y el vision board **Mi 2027** (gratis).
 - **11/12:** la marca pasa a ser "sentirse mejor, en cualquier etapa" (antes, solo "menos celular").
 - **11/12:** RESET Nutrición se adelantó de enero a fines de diciembre.
 - **11/12:** se suma una encuesta anónima en la web en formato quiz.
@@ -81,7 +84,7 @@ Resumen armado el 12 de diciembre de 2026 con la hoja de ruta del proyecto RESET
 - **Dominio elegido:** resetparaguay.com (Porkbun + Netlify DNS). **Pendiente** de compra y conexión.
 - **Créditos de Netlify (plan gratis):** 300 por mes; cada publicación gasta 15. Juntar los cambios y publicar de una vez.
 - **Contador:** GoatCounter, sin cookies ni datos personales. Un contador por botón de descarga. Texto en la página: "Esta página cuenta descargas sin cookies ni datos personales".
-- **Página de guías gratis (armada el 12/12, `guias.html`):** tiene la rumiación y los Mandalas con descarga directa, y la de 7 días por Instagram (falta su PDF para la descarga anónima). Contador GoatCounter conectado (cuenta `resetpy`, https://resetpy.goatcounter.com).
+- **Página de guías gratis (armada el 12/12, `guias.html`):** tiene Mi 2027, la rumiación, la de 7 días y los Mandalas, todas con descarga directa por Instagram (la de 7 días también se sigue pidiendo con RESET en Instagram). Contador GoatCounter conectado (cuenta `resetpy`, https://resetpy.goatcounter.com).
   - Por cada guía: título y subtítulo, "Sin registrarte, sin dejar tu nombre, sin comentar", botones "Para el celular" y "Para imprimir" y qué incluye.
   - "¿Querés seguir en contacto?" con WhatsApp y la palabra clave de Instagram, más una invitación a seguir la cuenta.
   - "Cuándo pedir ayuda" con la Línea 155 y el 911, y una nota de privacidad.
@@ -93,7 +96,6 @@ Resumen armado el 12 de diciembre de 2026 con la hoja de ruta del proyecto RESET
 - **Página de venta de RESET Hábitos (por armar):** escena de entrada, validación, cómo funciona, planes, sellos de confianza junto al botón y botón fijo abajo. Sin testimonios inventados.
 
 ## 10. Decisiones pendientes
-- **Slogan nuevo:** fecha límite domingo 20/12/2026.
 - **Link de pago:** alta en Pagopar en trámite (requisitos: probablemente RUC y cuenta bancaria). Si no llega, los lanzamientos salen con transferencia.
 - **Dominio:** comprar y conectar resetparaguay.com.
 - **RESET Nutrición:**
@@ -103,4 +105,4 @@ Resumen armado el 12 de diciembre de 2026 con la hoja de ruta del proyecto RESET
 - **Mensajes automáticos de Instagram:** elegir herramienta (LinkDM, CreatorFlow o ManyChat), del 15 al 22/12.
 - **Publicar la rumiación** (flyer, post PAUSA y PDF en la web) esta semana.
 - **Foto o video real de Horacio** para "Quién soy".
-- **Cuando se elija el slogan:** reemplazar el viejo en la web, en la historia "Quién soy 4" y en las guías de Hábitos.
+- **Slogan "Bajá un cambio.":** ya está en la web y en la guía de 7 días. Falta cambiarlo en la historia "Quién soy 4" de Instagram y en las guías de Hábitos.

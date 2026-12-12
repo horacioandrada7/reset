@@ -5,22 +5,20 @@
 ## Lo que tiene que hacer Horacio
 
 - [ ] **Semana del 14/12: publicar el post PAUSA en Instagram** y poner en la bio el link https://reset-py.netlify.app/guias.html (ahí están todas las guías gratis).
-- [ ] **Pasarle a Claude el PDF de la guía de 7 días** (celular y para imprimir) para la descarga directa en guias.html.
-- [ ] **Terminar el vision board** (gratis) y pasárselo a Claude (celular y para imprimir, si hay dos versiones).
-- [ ] **Elegir el slogan nuevo** antes del domingo 20/12 y decírselo a Claude para cambiarlo en el sitio.
+- [ ] **Cambiar el slogan a "Bajá un cambio."** en tus archivos de Canva: la historia "Quién soy 4" de Instagram, las guías de Hábitos y, si los volvés a exportar, el PDF de 7 días (el que está en la web ya lo cambió Claude).
+- [ ] (Opcional) En el PDF a color de Mi 2027, página 4, el texto clarito "pegá acá lo que quieras" sale como "pegd acd". Es casi invisible; si lo volvés a exportar, revisalo.
 - [ ] **Comprar resetparaguay.com** (Porkbun, alrededor de US$10–15 por año) y conectarlo en Netlify → Domain management.
 
 ## Lo que hace Claude cuando llegue lo de arriba
 
-- [ ] Descarga directa de la guía de 7 días.
-- [ ] Subir el vision board gratis a guias.html, con su contador.
-- [ ] Cambiar el slogan.
 - [ ] Sección Nutrición (del 21 al 27/12, cuando Silvia apruebe y entregue el contenido).
 - [ ] Página de venta de RESET Hábitos (antes del lanzamiento, alrededor del 28/12).
 - [ ] Encuesta anónima en formato quiz.
 
 ## Hecho
 
+- 12/12: slogan nuevo "Bajá un cambio." en el inicio, el pie de página y la última página de la guía de 7 días.
+- 12/12: guía de 7 días con descarga directa y vision board Mi 2027 gratis en guias.html, con tarjeta en el inicio. Nombres nuevos en GoatCounter: `guias/mi-2027/descarga-celular`, `guias/mi-2027/descarga-imprimir`, `inicio/mi-2027/descargar`, `guias/reset-7-dias/descarga-celular`, `guias/reset-7-dias/descarga-imprimir`, `inicio/reset-7-dias/descargar`.
 - 12/12: email de GoatCounter confirmado. Los números se ven en https://resetpy.goatcounter.com
 - 12/12: sitio online en https://reset-py.netlify.app, conectado a GitHub: cada cambio guardado se publica solo. El sitio viejo quedó como `reset-py-viejo` (se puede borrar más adelante, igual que `effervescent-melba-3b3bd8`, una prueba vieja).
 - 12/12: PDF de Mandalas gratis (celular y para imprimir) en guias.html y tarjeta en el inicio. Nombres nuevos en GoatCounter: `guias/mandalas/descarga-celular`, `guias/mandalas/descarga-imprimir`, `inicio/reset-mandalas/descargar`.
