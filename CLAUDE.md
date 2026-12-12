@@ -10,7 +10,7 @@ Si Horacio pregunta "¿qué me falta?", "¿qué tengo pendiente?" o algo parecid
 ## Cómo trabajar con Horacio
 - Hablale en español rioplatense con voseo, simple y sin tecnicismos. No es programador.
 - Antes de publicar, mostrale cómo queda (capturas en celular y computadora).
-- Juntá los cambios y guardalos en GitHub de una vez: cada push a `main` publica solo en Netlify (https://reset-py.netlify.app) y gasta 15 de los 300 créditos del mes.
+- Juntá los cambios y guardalos en GitHub de una vez: cada push a `main` publica solo en Netlify (https://resetparaguay.com) y gasta 15 de los 300 créditos del mes.
 - Al terminar una tarea, actualizá `docs/resumen-reset.md` si cambió un precio, un producto o una decisión.
 
 ## Reglas que no se rompen en la web

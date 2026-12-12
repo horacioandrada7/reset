@@ -58,7 +58,8 @@ Resumen armado el 12 de diciembre de 2026 con la hoja de ruta del proyecto RESET
 - **10/12:** la guía de 7 días pasó de 15.000 Gs a **gratis** (la pauta paga tuvo 11 conversaciones y 0 ventas). La web todavía muestra el precio viejo: **hay que sacarlo**.
 - **10/12:** la Agenda 2027 se dejó para después.
 - **10/12:** el PDF de rumiación quedó aprobado; se regala con la palabra PAUSA.
-- **10/12:** se eligió el dominio **resetparaguay.com** (todavía no está comprado ni conectado).
+- **10/12:** se eligió el dominio **resetparaguay.com**.
+- **12/12:** se compró resetparaguay.com en Netlify y quedó conectado a la web.
 - **10/12:** se definió RESET Hábitos (anual, 35.000 Gs de lanzamiento, mejoras gratis) y la lista de espera HÁBITOS.
 - **10/12:** se decidió reemplazar el slogan "Menos scroll. Más vida.".
 - **12/12:** slogan nuevo: **"Bajá un cambio."**
@@ -81,7 +82,7 @@ Resumen armado el 12 de diciembre de 2026 con la hoja de ruta del proyecto RESET
 
 ## 9. El sitio web
 - **Hoy (desde el 12/12):** https://reset-py.netlify.app, conectado al repositorio de GitHub `horacioandrada7/reset`: cada cambio guardado en `main` se publica solo (gasta 15 créditos). El sitio viejo se renombró `reset-py-viejo`.
-- **Dominio elegido:** resetparaguay.com (Porkbun + Netlify DNS). **Pendiente** de compra y conexión.
+- **Dominio:** **resetparaguay.com**, comprado en Netlify el 12/12/2026 (US$14,82 por año) y conectado al sitio reset-py. reset-py.netlify.app sigue funcionando.
 - **Créditos de Netlify (plan gratis):** 300 por mes; cada publicación gasta 15. Juntar los cambios y publicar de una vez.
 - **Contador:** GoatCounter, sin cookies ni datos personales. Un contador por botón de descarga. Texto en la página: "Esta página cuenta descargas sin cookies ni datos personales".
 - **Página de guías gratis (armada el 12/12, `guias.html`):** tiene Mi 2027, la rumiación, la de 7 días y los Mandalas, todas con descarga directa por Instagram (la de 7 días también se sigue pidiendo con RESET en Instagram). Contador GoatCounter conectado (cuenta `resetpy`, https://resetpy.goatcounter.com).
@@ -97,7 +98,6 @@ Resumen armado el 12 de diciembre de 2026 con la hoja de ruta del proyecto RESET
 
 ## 10. Decisiones pendientes
 - **Link de pago:** alta en Pagopar en trámite (requisitos: probablemente RUC y cuenta bancaria). Si no llega, los lanzamientos salen con transferencia.
-- **Dominio:** comprar y conectar resetparaguay.com.
 - **RESET Nutrición:**
   - Reunión con Silvia antes del 16/12 para confirmar el lanzamiento, el permiso para usar sus recetas publicadas y sus fotos, la matrícula, el reparto y si se muestran calorías (propuesta: no).
   - Precio final del plan.

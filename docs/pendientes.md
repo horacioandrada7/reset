@@ -4,10 +4,9 @@
 
 ## Lo que tiene que hacer Horacio
 
-- [ ] **Semana del 14/12: publicar el post PAUSA en Instagram** y poner en la bio el link https://reset-py.netlify.app/guias.html (ahí están todas las guías gratis).
+- [ ] **Semana del 14/12: publicar el post PAUSA en Instagram** y poner en la bio el link https://resetparaguay.com/guias.html (ahí están todas las guías gratis).
 - [ ] **Cambiar el slogan a "Bajá un cambio."** en tus archivos de Canva: la historia "Quién soy 4" de Instagram, las guías de Hábitos y, si los volvés a exportar, el PDF de 7 días (el que está en la web ya lo cambió Claude).
 - [ ] (Opcional) En el PDF a color de Mi 2027, página 4, el texto clarito "pegá acá lo que quieras" sale como "pegd acd". Es casi invisible; si lo volvés a exportar, revisalo.
-- [ ] **Comprar resetparaguay.com** (Porkbun, alrededor de US$10–15 por año) y conectarlo en Netlify → Domain management.
 
 ## Lo que hace Claude cuando llegue lo de arriba
 
@@ -17,6 +16,7 @@
 
 ## Hecho
 
+- 12/12: dominio resetparaguay.com comprado en Netlify (US$14,82 por año) y conectado. Link para compartir: https://resetparaguay.com · para la bio: https://resetparaguay.com/guias.html
 - 12/12: slogan nuevo "Bajá un cambio." en el inicio, el pie de página y la última página de la guía de 7 días.
 - 12/12: guía de 7 días con descarga directa y vision board Mi 2027 gratis en guias.html, con tarjeta en el inicio. Nombres nuevos en GoatCounter: `guias/mi-2027/descarga-celular`, `guias/mi-2027/descarga-imprimir`, `inicio/mi-2027/descargar`, `guias/reset-7-dias/descarga-celular`, `guias/reset-7-dias/descarga-imprimir`, `inicio/reset-7-dias/descargar`.
 - 12/12: email de GoatCounter confirmado. Los números se ven en https://resetpy.goatcounter.com
