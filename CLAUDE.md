@@ -4,6 +4,9 @@ Sitio estático de RESET, la marca de bienestar de Horacio (Paraguay). Un solo `
 
 **Antes de cambiar cualquier texto, leé `docs/resumen-reset.md`**: marca, tono, productos, precios y decisiones. Si algo choca con lo que diga Horacio, vale lo que diga Horacio. Si falta un dato, preguntá: nunca lo inventes.
 
+## Pendientes
+Si Horacio pregunta "¿qué me falta?", "¿qué tengo pendiente?" o algo parecido, leé `docs/pendientes.md` y contestale con esa lista, primero lo que tiene que hacer él. Al terminar cualquier tarea, actualizá ese archivo (tachá lo hecho, sumá lo nuevo, cambiá la fecha) y guardalo en GitHub.
+
 ## Cómo trabajar con Horacio
 - Hablale en español rioplatense con voseo, simple y sin tecnicismos. No es programador.
 - Antes de publicar, mostrale cómo queda (capturas en celular y computadora).
