@@ -16,11 +16,11 @@
 
 ## Hecho
 
-- 12/12: dominio resetparaguay.com comprado en Netlify (US$14,82 por año) y conectado. Link para compartir: https://resetparaguay.com · para la bio: https://resetparaguay.com/guias.html
+- 12/12: dominio resetparaguay.com comprado en Netlify (US$14,82 por año, se renueva solo alrededor del 8/11/2027: tener la tarjeta al día) y conectado. Link para compartir: https://resetparaguay.com · para la bio: https://resetparaguay.com/guias.html
 - 12/12: slogan nuevo "Bajá un cambio." en el inicio, el pie de página y la última página de la guía de 7 días.
 - 12/12: guía de 7 días con descarga directa y vision board Mi 2027 gratis en guias.html, con tarjeta en el inicio. Nombres nuevos en GoatCounter: `guias/mi-2027/descarga-celular`, `guias/mi-2027/descarga-imprimir`, `inicio/mi-2027/descargar`, `guias/reset-7-dias/descarga-celular`, `guias/reset-7-dias/descarga-imprimir`, `inicio/reset-7-dias/descargar`.
 - 12/12: email de GoatCounter confirmado. Los números se ven en https://resetpy.goatcounter.com
-- 12/12: sitio online en https://reset-py.netlify.app, conectado a GitHub: cada cambio guardado se publica solo. El sitio viejo quedó como `reset-py-viejo` (se puede borrar más adelante, igual que `effervescent-melba-3b3bd8`, una prueba vieja).
+- 12/12: sitio online en https://reset-py.netlify.app, conectado a GitHub: cada cambio guardado se publica solo. Los sitios viejos de Netlify (`reset-py-viejo` y `effervescent-melba-3b3bd8`) ya se borraron.
 - 12/12: PDF de Mandalas gratis (celular y para imprimir) en guias.html y tarjeta en el inicio. Nombres nuevos en GoatCounter: `guias/mandalas/descarga-celular`, `guias/mandalas/descarga-imprimir`, `inicio/reset-mandalas/descargar`.
 - 12/12: contador GoatCounter (cuenta `resetpy`) en las dos páginas, con un nombre por botón (por ejemplo `guias/cuando-la-cabeza-no-para/descarga-celular`). Empieza a contar cuando el sitio esté online.
 
