@@ -9,12 +9,14 @@
 - [ ] **Confirmar el email de GoatCounter** (el link que llegó a tu correo). Los números se ven en https://resetpy.goatcounter.com
 - [ ] **Publicar el post PAUSA en Instagram** (la guía de rumiación ya está en la web, en guias.html).
 - [ ] **Pasarle a Claude el PDF de la guía de 7 días** (celular y para imprimir) para la descarga directa en guias.html.
+- [ ] **Terminar el vision board** (gratis) y pasárselo a Claude (celular y para imprimir, si hay dos versiones).
 - [ ] **Elegir el slogan nuevo** antes del domingo 20/12 y decírselo a Claude para cambiarlo en el sitio.
 - [ ] **Comprar resetparaguay.com** (Porkbun, alrededor de US$10–15 por año) y conectarlo en Netlify → Domain management.
 
 ## Lo que hace Claude cuando llegue lo de arriba
 
 - [ ] Descarga directa de la guía de 7 días.
+- [ ] Subir el vision board gratis a guias.html, con su contador.
 - [ ] Cambiar el slogan.
 - [ ] Sección Nutrición (del 21 al 27/12, cuando Silvia apruebe y entregue el contenido).
 - [ ] Página de venta de RESET Hábitos (antes del lanzamiento, alrededor del 28/12).
