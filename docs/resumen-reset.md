@@ -77,7 +77,7 @@ Resumen armado el 12 de diciembre de 2026 con la hoja de ruta del proyecto RESET
 - Palabras clave: **RESET** (guía de 7 días), **PAUSA** (rumiación), **HÁBITOS** (lista de espera de Hábitos), **MENÚ** (resultado del quiz de Nutrición por WhatsApp), **NUTRICIÓN** (compra de Nutrición por WhatsApp).
 
 ## 9. El sitio web
-- **Hoy:** reset-py.netlify.app (versión demo). Se publica arrastrando la carpeta a Netlify.
+- **Hoy (desde el 12/12):** https://reset-py.netlify.app, conectado al repositorio de GitHub `horacioandrada7/reset`: cada cambio guardado en `main` se publica solo (gasta 15 créditos). El sitio viejo se renombró `reset-py-viejo`.
 - **Dominio elegido:** resetparaguay.com (Porkbun + Netlify DNS). **Pendiente** de compra y conexión.
 - **Créditos de Netlify (plan gratis):** 300 por mes; cada publicación gasta 15. Juntar los cambios y publicar de una vez.
 - **Contador:** GoatCounter, sin cookies ni datos personales. Un contador por botón de descarga. Texto en la página: "Esta página cuenta descargas sin cookies ni datos personales".

@@ -4,10 +4,8 @@
 
 ## Lo que tiene que hacer Horacio
 
-- [ ] **Conectar Netlify al repositorio** para que el sitio salga online solo con cada cambio.
-  En app.netlify.com: Add new site → Import an existing project → GitHub → `reset` → Deploy. Después, en Site configuration → Change site name, poner `reset-py` (antes borrar o renombrar el sitio viejo).
 - [ ] **Confirmar el email de GoatCounter** (el link que llegó a tu correo). Los números se ven en https://resetpy.goatcounter.com
-- [ ] **Publicar el post PAUSA en Instagram** (la guía de rumiación ya está en la web, en guias.html).
+- [ ] **Publicar el post PAUSA en Instagram** y poner en la bio el link https://reset-py.netlify.app/guias.html (ahí están todas las guías gratis).
 - [ ] **Pasarle a Claude el PDF de la guía de 7 días** (celular y para imprimir) para la descarga directa en guias.html.
 - [ ] **Terminar el vision board** (gratis) y pasárselo a Claude (celular y para imprimir, si hay dos versiones).
 - [ ] **Elegir el slogan nuevo** antes del domingo 20/12 y decírselo a Claude para cambiarlo en el sitio.
@@ -24,6 +22,7 @@
 
 ## Hecho
 
+- 12/12: sitio online en https://reset-py.netlify.app, conectado a GitHub: cada cambio guardado se publica solo. El sitio viejo quedó como `reset-py-viejo` (se puede borrar más adelante, igual que `effervescent-melba-3b3bd8`, una prueba vieja).
 - 12/12: PDF de Mandalas gratis (celular y para imprimir) en guias.html y tarjeta en el inicio. Nombres nuevos en GoatCounter: `guias/mandalas/descarga-celular`, `guias/mandalas/descarga-imprimir`, `inicio/reset-mandalas/descargar`.
 - 12/12: contador GoatCounter (cuenta `resetpy`) en las dos páginas, con un nombre por botón (por ejemplo `guias/cuando-la-cabeza-no-para/descarga-celular`). Empieza a contar cuando el sitio esté online.
 
