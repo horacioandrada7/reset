@@ -23,6 +23,12 @@ Si Horacio pregunta "¿qué me falta?", "¿qué tengo pendiente?" o algo parecid
 - No mostrar como disponibles: Agenda 2027, 7 días interactivo, Life Planner, Organizador.
 - Nada de James Clear ni "Hábitos Atómicos".
 
+## Contador de visitas y clics (GoatCounter)
+Cuenta `resetpy` (https://resetpy.goatcounter.com). Siempre que agregues algo al sitio:
+- Toda página nueva lleva, justo antes de `</body>`: `<script data-goatcounter="https://resetpy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`
+- Todo botón o link nuevo de descarga, WhatsApp, Instagram o teléfono lleva `data-goatcounter-click="pagina/seccion/accion"`, en minúsculas y sin tildes. Ejemplos: `guias/mandalas/descarga-celular`, `inicio/reset-14-dias/pedila`. Nunca repitas un nombre.
+- Al avisarle a Horacio de un cambio, decile qué nombres nuevos va a ver en GoatCounter.
+
 ## Diseño
 - Colores: olivo #65745B, salvia #DCE2D2, crema #F3EFE5, gris #343B32, blanco #FFFEFA.
 - Tipografías: DM Serif Display (títulos) e Inter (texto), desde Google Fonts.
