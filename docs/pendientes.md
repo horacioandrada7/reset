@@ -22,6 +22,7 @@
 
 ## Hecho
 
+- 12/12: PDF de Mandalas gratis (celular y para imprimir) en guias.html y tarjeta en el inicio. Nombres nuevos en GoatCounter: `guias/mandalas/descarga-celular`, `guias/mandalas/descarga-imprimir`, `inicio/reset-mandalas/descargar`.
 - 12/12: contador GoatCounter (cuenta `resetpy`) en las dos páginas, con un nombre por botón (por ejemplo `guias/cuando-la-cabeza-no-para/descarga-celular`). Empieza a contar cuando el sitio esté online.
 
 - 12/12: sitio pasado a GitHub (`horacioandrada7/reset`) con los productos al día, sin el slogan viejo ni la Agenda 2027, y con "Cuándo pedir ayuda".
