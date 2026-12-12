@@ -80,7 +80,7 @@ Resumen armado el 12 de diciembre de 2026 con la hoja de ruta del proyecto RESET
 - **Dominio elegido:** resetparaguay.com (Porkbun + Netlify DNS). **Pendiente** de compra y conexión.
 - **Créditos de Netlify (plan gratis):** 300 por mes; cada publicación gasta 15. Juntar los cambios y publicar de una vez.
 - **Contador:** GoatCounter, sin cookies ni datos personales. Un contador por botón de descarga. Texto en la página: "Esta página cuenta descargas sin cookies ni datos personales".
-- **Página de guías gratis (armada el 12/12, `guias.html`):** tiene la rumiación con descarga directa y la de 7 días por Instagram (falta su PDF para la descarga anónima). Falta el contador GoatCounter (se necesita el código de la cuenta).
+- **Página de guías gratis (armada el 12/12, `guias.html`):** tiene la rumiación con descarga directa y la de 7 días por Instagram (falta su PDF para la descarga anónima). Contador GoatCounter conectado (cuenta `resetpy`, https://resetpy.goatcounter.com).
   - Por cada guía: título y subtítulo, "Sin registrarte, sin dejar tu nombre, sin comentar", botones "Para el celular" y "Para imprimir" y qué incluye.
   - "¿Querés seguir en contacto?" con WhatsApp y la palabra clave de Instagram, más una invitación a seguir la cuenta.
   - "Cuándo pedir ayuda" con la Línea 155 y el 911, y una nota de privacidad.

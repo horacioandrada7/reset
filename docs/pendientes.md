@@ -6,7 +6,7 @@
 
 - [ ] **Conectar Netlify al repositorio** para que el sitio salga online solo con cada cambio.
   En app.netlify.com: Add new site → Import an existing project → GitHub → `reset` → Deploy. Después, en Site configuration → Change site name, poner `reset-py` (antes borrar o renombrar el sitio viejo).
-- [ ] **Crear la cuenta de GoatCounter** (gratis) en goatcounter.com y pasarle a Claude el código elegido (por ejemplo `resetparaguay`, que queda como resetparaguay.goatcounter.com). Con eso Claude agrega el contador de clics de cada botón.
+- [ ] **Confirmar el email de GoatCounter** (el link que llegó a tu correo). Los números se ven en https://resetpy.goatcounter.com
 - [ ] **Publicar el post PAUSA en Instagram** (la guía de rumiación ya está en la web, en guias.html).
 - [ ] **Pasarle a Claude el PDF de la guía de 7 días** (celular y para imprimir) para la descarga directa en guias.html.
 - [ ] **Elegir el slogan nuevo** antes del domingo 20/12 y decírselo a Claude para cambiarlo en el sitio.
@@ -14,7 +14,6 @@
 
 ## Lo que hace Claude cuando llegue lo de arriba
 
-- [ ] Contador GoatCounter en cada botón de descarga, Instagram y WhatsApp, con el texto "Esta página cuenta descargas sin cookies ni datos personales".
 - [ ] Descarga directa de la guía de 7 días.
 - [ ] Cambiar el slogan.
 - [ ] Sección Nutrición (del 21 al 27/12, cuando Silvia apruebe y entregue el contenido).
@@ -22,6 +21,8 @@
 - [ ] Encuesta anónima en formato quiz.
 
 ## Hecho
+
+- 12/12: contador GoatCounter (cuenta `resetpy`) en las dos páginas, con un nombre por botón (por ejemplo `guias/cuando-la-cabeza-no-para/descarga-celular`). Empieza a contar cuando el sitio esté online.
 
 - 12/12: sitio pasado a GitHub (`horacioandrada7/reset`) con los productos al día, sin el slogan viejo ni la Agenda 2027, y con "Cuándo pedir ayuda".
 - 12/12: página de guías gratis con el PDF de rumiación (celular y para imprimir).
