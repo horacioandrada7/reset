@@ -16,6 +16,8 @@
 
 ## Hecho
 
+- 16/12: preparados en la rama `nuevos-productos-dic` (sin publicar hasta el ok de Horacio): Menú de pausas gratis, tarjeta de Domingo RESET (15.000 Gs, por WhatsApp, sin PDF) y RESET Niños · Vacaciones sin pantalla (3 a 6 y 6 a 8 años). Nombres nuevos en GoatCounter: `guias/menu-de-pausas/descarga-celular`, `guias/menu-de-pausas/descarga-imprimir`, `inicio/menu-de-pausas/descargar`, `inicio/domingo-reset/pedilo`, `guias/reset-ninos-3-a-6/descarga`, `guias/reset-ninos-6-a-8/descarga`, `inicio/reset-ninos/descargar`. "Ronda sin celu" no va en la web (producto físico a futuro).
+
 - 12/12: dominio resetparaguay.com comprado en Netlify (US$14,82 por año, se renueva solo alrededor del 8/11/2027: tener la tarjeta al día) y conectado. Link para compartir: https://resetparaguay.com · para la bio: https://resetparaguay.com/guias.html
 - 12/12: slogan nuevo "Bajá un cambio." en el inicio, el pie de página y la última página de la guía de 7 días.
 - 12/12: guía de 7 días con descarga directa y vision board Mi 2027 gratis en guias.html, con tarjeta en el inicio. Nombres nuevos en GoatCounter: `guias/mi-2027/descarga-celular`, `guias/mi-2027/descarga-imprimir`, `inicio/mi-2027/descargar`, `guias/reset-7-dias/descarga-celular`, `guias/reset-7-dias/descarga-imprimir`, `inicio/reset-7-dias/descargar`.
