@@ -135,3 +135,12 @@ footer a{color:var(--salvia)}
 .contacto2 .txt{flex:1 1 380px;display:flex;flex-direction:column;gap:16px;color:var(--suave);font-size:18px}
 .priv{font-size:14px;color:var(--suave);margin-top:6px}
 @media(max-width:720px){.guia{grid-template-columns:1fr;padding:24px;gap:28px}.guia .tapa{max-width:240px}}
+/* Tapas con imagen real y portada en tarjetas */
+.guia .tapa.foto{padding:0;background:var(--crema);border:1px solid var(--salvia)}
+.guia .tapa.foto::before{display:none}
+.guia .tapa.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.guia .tapa.ninos{background:var(--salvia);color:var(--tinta)}
+.guia .tapa.ninos::before{background:radial-gradient(circle,var(--papel) 0 34%,transparent 35%);width:46%;right:12%;top:14%}
+.guia .tapa.ninos::after{content:"";position:absolute;left:-10%;right:-10%;top:52%;bottom:0;border-radius:50% 50% 0 0;background:rgba(101,116,91,.25)}
+.guia .tapa.ninos b,.guia .tapa.ninos span{position:relative}
+.card .portada{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:14px;border:1px solid var(--salvia);margin-bottom:6px}
